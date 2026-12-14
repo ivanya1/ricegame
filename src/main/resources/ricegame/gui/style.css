@@ -1,0 +1,280 @@
+/* Общий стиль */
+.root {
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+}
+
+.menu-root,
+.game-root {
+    -fx-background-color: #eeeeee;
+}
+
+.menu-button,
+.diff-button,
+.ghost-button,
+.action-button {
+    -fx-background-color: #dddddd;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-color: #999999;
+    -fx-border-width: 1;
+    -fx-text-fill: #222222;
+    -fx-cursor: hand;
+}
+
+.menu-button:hover,
+.diff-button:hover,
+.ghost-button:hover,
+.action-button:hover {
+    -fx-background-color: #cccccc;
+}
+
+.menu-button:pressed,
+.diff-button:pressed,
+.ghost-button:pressed,
+.action-button:pressed {
+    -fx-background-color: #bbbbbb;
+}
+
+.menu-button:focused,
+.diff-button:focused,
+.ghost-button:focused,
+.action-button:focused {
+    -fx-border-color: #333333;
+}
+
+/* Главное меню */
+.menu-title {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222222;
+}
+
+.menu-subtitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: #555555;
+}
+
+.menu-button {
+    -fx-font-size: 17px;
+    -fx-background-color: #c4d8bb;
+}
+
+.menu-button-secondary {
+    -fx-background-color: #dddddd;
+}
+
+/* Настройки */
+.settings-card,
+.result-card {
+    -fx-background-color: white;
+    -fx-border-color: #aaaaaa;
+    -fx-padding: 20;
+}
+
+.menu-title-small,
+.result-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.settings-section {
+    -fx-font-weight: bold;
+}
+
+.settings-description {
+    -fx-text-fill: #333333;
+}
+
+.settings-note {
+    -fx-font-size: 12px;
+    -fx-text-fill: #555555;
+}
+
+.diff-button:selected {
+    -fx-background-color: #aac99e;
+    -fx-font-weight: bold;
+}
+
+/* Верхняя панель */
+.top-bar {
+    -fx-background-color: #dddddd;
+    -fx-padding: 8 12;
+    -fx-border-color: #aaaaaa;
+    -fx-border-width: 0 0 1 0;
+}
+
+.chip {
+    -fx-background-color: #f8f8f8;
+    -fx-border-color: #bbbbbb;
+    -fx-padding: 4 8;
+    -fx-min-width: 64;
+}
+
+.chip-title {
+    -fx-font-size: 11px;
+    -fx-text-fill: #444444;
+}
+
+.chip-value {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.chip-rice .chip-value   { -fx-text-fill: #785600; }
+.chip-water .chip-value  { -fx-text-fill: #245d91; }
+.chip-field .chip-value  { -fx-text-fill: #37632c; }
+.chip-people .chip-value { -fx-text-fill: #644474; }
+
+.turn-chip {
+    -fx-background-color: #c4d8bb;
+}
+
+.ghost-button {
+    -fx-padding: 5 9;
+}
+
+/* Поле и легенда */
+.cell,
+.legend-swatch {
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-width: 1;
+}
+
+.cell {
+    -fx-padding: 0;
+}
+
+.cell:disabled,
+.cell-big:disabled,
+.cell-small:disabled {
+    -fx-opacity: 1;
+}
+
+.cell-big {
+    -fx-font-weight: bold;
+    -fx-text-fill: #222222;
+}
+
+.cell-small {
+    -fx-text-fill: #444444;
+}
+
+.cell-player,
+.legend-player {
+    -fx-background-color: #8db8e0;
+    -fx-border-color: #4c7196;
+}
+
+.cell-ai,
+.legend-ai {
+    -fx-background-color: #df9696;
+    -fx-border-color: #984d4d;
+}
+
+.cell-free,
+.legend-free {
+    -fx-background-color: #dfd9c5;
+    -fx-border-color: #a39a7c;
+}
+
+.cell-open,
+.legend-open {
+    -fx-background-color: #b7d99c;
+    -fx-border-color: #548337;
+}
+
+.cell-poor {
+    -fx-background-color: #efcf88;
+    -fx-border-color: #947031;
+}
+
+.cell-open,
+.cell-poor {
+    -fx-cursor: hand;
+}
+
+.cell-open:hover {
+    -fx-background-color: #a4cc84;
+}
+
+.cell-poor:hover {
+    -fx-background-color: #e5be69;
+}
+
+.cell:focused {
+    -fx-border-color: #222222;
+    -fx-border-width: 2;
+}
+
+.legend-text {
+    -fx-font-size: 12px;
+    -fx-text-fill: #444444;
+}
+
+/* Журнал */
+.journal-panel {
+    -fx-padding: 10 12 4 0;
+}
+
+.journal-title {
+    -fx-font-weight: bold;
+}
+
+.log-view {
+    -fx-background-color: white;
+    -fx-background-insets: 0;
+    -fx-border-color: #aaaaaa;
+}
+
+/* Кнопки действий и подсказки */
+.bottom-panel {
+    -fx-padding: 6 12 10 12;
+}
+
+.action-button {
+    -fx-padding: 7 12;
+}
+
+.action-water { -fx-background-color: #c6dcef; }
+.action-field { -fx-background-color: #c8dfb4; }
+.action-build { -fx-background-color: #e4c9ac; }
+
+.action-button:disabled {
+    -fx-opacity: 0.5;
+}
+
+.hint-label,
+.status-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #444444;
+}
+
+/* Итог игры */
+.overlay-dim {
+    -fx-background-color: rgba(0, 0, 0, 0.45);
+}
+
+.result-win,
+.feedback-ok {
+    -fx-text-fill: #35652d;
+}
+
+.result-lose,
+.feedback-error {
+    -fx-text-fill: #a52e2e;
+}
+
+.result-draw {
+    -fx-text-fill: #555555;
+}
+
+.result-summary {
+    -fx-text-fill: #333333;
+    -fx-text-alignment: center;
+}
+
+.feedback {
+    -fx-font-size: 12px;
+}
